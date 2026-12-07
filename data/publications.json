@@ -1589,18 +1589,6 @@
     "bibtex": "@inproceedings{xi2005knowledge,\n  title={Knowledge-based active appearance model applied in medical image localization},\n  author={Xi, Pengcheng and Xu, Tao and Zhao, Zheng},\n  booktitle={IEEE International Conference Mechatronics and Automation, 2005},\n  volume={2},\n  pages={637--642},\n  year={2005},\n  organization={IEEE}\n}\n"
   },
   {
-    "id": "cai2004robust",
-    "title": "Robust digital image watermarking method against RST attacks",
-    "authors": "Lian Cai, Sidan Du",
-    "year": 2004,
-    "venue": "2004 International Conference on Signal Processing and Communications, 2004. SPCOM'04.",
-    "type": "Conference",
-    "topic": "Foundations & other research",
-    "links": [],
-    "source": "Google Scholar export",
-    "bibtex": "@inproceedings{cai2004robust,\n  title={Robust digital image watermarking method against RST attacks},\n  author={Cai, Lian and Du, Sidan},\n  booktitle={2004 International Conference on Signal Processing and Communications, 2004. SPCOM'04.},\n  pages={491--495},\n  year={2004},\n  organization={IEEE}\n}\n"
-  },
-  {
     "id": "xi2004noising",
     "title": "De-noising and recovering images based on kernel pca theory",
     "authors": "Pengcheng Xi",
