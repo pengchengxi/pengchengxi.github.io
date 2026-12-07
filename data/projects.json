@@ -1,0 +1,41 @@
+[
+  {
+    "title": "Physical AI & robotics",
+    "slug": "robotics",
+    "summary": "Learning robot manipulation from human demonstrations, with multimodal teleoperation, haptic feedback, compliance and shared autonomy.",
+    "details": "The Canada–Japan Assistive Robotics for Caregiving (ARC) project investigates human-guided learning for assistive manipulation. Our published work compares teleoperation interfaces, analyzes demonstration signals, and examines haptic feedback for visuomotor policy learning.",
+    "image": "images/diagram.png",
+    "category": "Physical AI & robotics"
+  },
+  {
+    "title": "Human–autonomy teaming",
+    "slug": "teaming",
+    "summary": "Human intent, trust, situational awareness and effective collaboration with autonomous systems.",
+    "details": "Research explores human-centered interaction, multimodal sensing and methods for supporting effective human–autonomy collaboration.",
+    "category": "Human–autonomy teaming"
+  },
+  {
+    "title": "Human motion & 3D vision",
+    "slug": "motion",
+    "summary": "Generative models for human motion, motion capture processing, human–scene reconstruction and digital human modeling.",
+    "details": "Recent published work includes motion cleanup from unpaired data and scene-aligned reconstruction from monocular video. Earlier work examines 3D human shape and anthropometry.",
+    "image": "images/teaser.png",
+    "category": "Human motion & 3D vision"
+  },
+  {
+    "title": "Digital health & multimodal AI",
+    "slug": "health",
+    "summary": "Human-centered sensing and learning with audio, video, physiological signals and clinical data.",
+    "details": "Research includes privacy-preserving cough analysis, EEG analytics, medical imaging and activity understanding for health and aging in place.",
+    "image": "images/laska5-3568985-large.gif",
+    "category": "Digital health & multimodal AI"
+  },
+  {
+    "title": "Food & agriculture",
+    "slug": "food",
+    "summary": "AI for dietary assessment, food image understanding, 3D reconstruction and intelligent sensing.",
+    "details": "Published work spans nutrition estimation, food datasets and modeling food degradation through multimodal features.",
+    "image": "images/fruits.png",
+    "category": "Food & agriculture"
+  }
+]
