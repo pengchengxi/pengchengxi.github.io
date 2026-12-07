@@ -1,0 +1,515 @@
+[
+  {
+    "name": "Geoffrey Hanks",
+    "institution": "University of Waterloo",
+    "level": "PhD candidate",
+    "term": "Fall 2026 – Winter 2027",
+    "topic": "Force control for robot learning",
+    "current": true,
+    "year": 2026
+  },
+  {
+    "name": "Yiran Liu",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2026",
+    "topic": "Assistive robotics for caregiving",
+    "current": true,
+    "year": 2026
+  },
+  {
+    "name": "Linda Chu",
+    "institution": "University of British Columbia",
+    "level": "Undergraduate",
+    "term": "Fall 2026",
+    "topic": "Robot learning",
+    "current": true,
+    "year": 2026
+  },
+  {
+    "name": "Joanna Peng",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2026",
+    "topic": "Trust in human–autonomy teaming",
+    "current": true,
+    "year": 2026
+  },
+  {
+    "name": "Shunyu Yu",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2026",
+    "topic": "Human intent in human–autonomy teaming",
+    "current": true,
+    "year": 2026
+  },
+  {
+    "name": "Niel Yang",
+    "institution": "McMaster University",
+    "level": "Undergraduate",
+    "term": "Summer 2026",
+    "topic": "Olfactory sensing and AI",
+    "current": false,
+    "year": 2026
+  },
+  {
+    "name": "Shaan Mehta",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Summer 2026",
+    "topic": "Intelligent robotics",
+    "current": false,
+    "year": 2026
+  },
+  {
+    "name": "Hala Alzureiqi",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Summer 2026",
+    "topic": "Trust prediction in human–autonomy teaming",
+    "current": false,
+    "year": 2026
+  },
+  {
+    "name": "Y. Liu",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Winter 2026",
+    "topic": "Generative AI for 3D human motion",
+    "current": false,
+    "year": 2026
+  },
+  {
+    "name": "L. Sun",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Winter 2026",
+    "topic": "Trust prediction in human–autonomy teaming",
+    "current": false,
+    "year": 2026
+  },
+  {
+    "name": "A. Schreder",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Winter 2026",
+    "topic": "Interfaces for human–autonomy teaming",
+    "current": false,
+    "year": 2026
+  },
+  {
+    "name": "J. Peng",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Winter 2026",
+    "topic": "Intelligent robotics for assistive living",
+    "current": false,
+    "year": 2026
+  },
+  {
+    "name": "B. Tran",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2025",
+    "topic": "Intelligent robotics with force sensing",
+    "current": false,
+    "year": 2025
+  },
+  {
+    "name": "M. Dola",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2025",
+    "topic": "Diffusion models for intelligent robotics",
+    "current": false,
+    "year": 2025
+  },
+  {
+    "name": "R. Scollie",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2025",
+    "topic": "Trust evaluation in autonomous systems",
+    "current": false,
+    "year": 2025
+  },
+  {
+    "name": "E. Zhao",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2025",
+    "topic": "Age-conditioned human motion generation",
+    "current": false,
+    "year": 2025
+  },
+  {
+    "name": "Y. Kang",
+    "institution": "University of Waterloo",
+    "level": "Master’s",
+    "term": "Fall 2025",
+    "topic": "Olfactory sensing and AI",
+    "current": false,
+    "year": 2025
+  },
+  {
+    "name": "K. Habashy",
+    "institution": "University of Waterloo",
+    "level": "Master’s",
+    "term": "Winter and Summer 2025",
+    "topic": "Motion generation",
+    "current": false,
+    "year": 2025
+  },
+  {
+    "name": "J. Li",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Summer 2025",
+    "topic": "AI-based motion generation",
+    "current": false,
+    "year": 2025
+  },
+  {
+    "name": "B. Chharawala",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Summer 2025",
+    "topic": "Intelligent robotics",
+    "current": false,
+    "year": 2025
+  },
+  {
+    "name": "S. Liu",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Winter 2025",
+    "topic": "Robotics and AI",
+    "current": false,
+    "year": 2025
+  },
+  {
+    "name": "S. Yang",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Winter 2025",
+    "topic": "Robotics and AI",
+    "current": false,
+    "year": 2025
+  },
+  {
+    "name": "N. Madadi",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2024",
+    "topic": "Robotics",
+    "current": false,
+    "year": 2024
+  },
+  {
+    "name": "J. Kesan",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Summer 2024",
+    "topic": "Multimodal AI, video retrieval and action recognition",
+    "current": false,
+    "year": 2024
+  },
+  {
+    "name": "L. Murray",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Summer 2024",
+    "topic": "Robotics",
+    "current": false,
+    "year": 2024
+  },
+  {
+    "name": "Z. Cook",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Summer 2024",
+    "topic": "Robotics, EEG, generative and explainable AI",
+    "current": false,
+    "year": 2024
+  },
+  {
+    "name": "E. Gu",
+    "institution": "Dalhousie University",
+    "level": "Undergraduate",
+    "term": "Winter 2024",
+    "topic": "AI for audio and computer vision",
+    "current": false,
+    "year": 2024
+  },
+  {
+    "name": "S. Li",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Winter 2024",
+    "topic": "Generative AI for audio and computer vision",
+    "current": false,
+    "year": 2024
+  },
+  {
+    "name": "A. Deshpande",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Winter 2024",
+    "topic": "Intelligent robotics and multimodal learning",
+    "current": false,
+    "year": 2024
+  },
+  {
+    "name": "C. Zhao",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Winter 2024",
+    "topic": "EEG, generative AI and multimodal learning",
+    "current": false,
+    "year": 2024
+  },
+  {
+    "name": "Z. Cook",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2023",
+    "topic": "EEG, generative and explainable AI",
+    "current": false,
+    "year": 2023
+  },
+  {
+    "name": "J. Wang",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2023",
+    "topic": "Multimodal deep learning",
+    "current": false,
+    "year": 2023
+  },
+  {
+    "name": "C. Zhao",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Summer 2023",
+    "topic": "Multimodal learning and integration",
+    "current": false,
+    "year": 2023
+  },
+  {
+    "name": "G. Sinha",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Summer 2023",
+    "topic": "Deep learning for EEG",
+    "current": false,
+    "year": 2023
+  },
+  {
+    "name": "S. Li",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Summer 2023",
+    "topic": "Deep learning for IoT",
+    "current": false,
+    "year": 2023
+  },
+  {
+    "name": "K. Parmar",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Winter 2023",
+    "topic": "Deep learning for food and medical imaging",
+    "current": false,
+    "year": 2023
+  },
+  {
+    "name": "Z. Gu",
+    "institution": "McMaster University",
+    "level": "Master’s",
+    "term": "Winter 2023",
+    "topic": "Deep learning for EEG",
+    "current": false,
+    "year": 2023
+  },
+  {
+    "name": "Y. Shen",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Winter 2023",
+    "topic": "Deep learning for audio",
+    "current": false,
+    "year": 2023
+  },
+  {
+    "name": "K. Habashy",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2022",
+    "topic": "Audio analysis and deep learning",
+    "current": false,
+    "year": 2022
+  },
+  {
+    "name": "Z. Zhang",
+    "institution": "McMaster University",
+    "level": "Undergraduate",
+    "term": "Fall 2022",
+    "topic": "Deep learning for audio",
+    "current": false,
+    "year": 2022
+  },
+  {
+    "name": "G. Sinha",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2022",
+    "topic": "Machine learning for nutrition intake tracking",
+    "current": false,
+    "year": 2022
+  },
+  {
+    "name": "K. Habashy",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Summer 2022",
+    "topic": "Deep learning for audio and neurological data",
+    "current": false,
+    "year": 2022
+  },
+  {
+    "name": "K. Habashy",
+    "institution": "University of Waterloo",
+    "level": "",
+    "term": "Winter 2022",
+    "topic": "Deep learning for audio analysis in aging in place",
+    "current": false,
+    "year": 2022
+  },
+  {
+    "name": "K. Ma",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Winter 2022",
+    "topic": "COVID-Net and self-supervised learning",
+    "current": false,
+    "year": 2022
+  },
+  {
+    "name": "S. He",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2021",
+    "topic": "Self-supervised learning and neural architectures",
+    "current": false,
+    "year": 2021
+  },
+  {
+    "name": "J. Zhang",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Summer 2021",
+    "topic": "COVID-Net, few-shot and self-supervised learning",
+    "current": false,
+    "year": 2021
+  },
+  {
+    "name": "A. Shim",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Winter 2021",
+    "topic": "COVID-Net and cough analysis",
+    "current": false,
+    "year": 2021
+  },
+  {
+    "name": "H. Azimi",
+    "institution": "University of Ottawa",
+    "level": "Volunteer visitor",
+    "term": "Fall 2020",
+    "topic": "Deep learning for fungal infection of wheat",
+    "current": false,
+    "year": 2020
+  },
+  {
+    "name": "J. Zhang",
+    "institution": "University of Waterloo",
+    "level": "Undergraduate",
+    "term": "Fall 2020",
+    "topic": "COVID-Net and cough analysis",
+    "current": false,
+    "year": 2020
+  },
+  {
+    "name": "H. As’Ad",
+    "institution": "University of Ottawa",
+    "level": "PhD candidate",
+    "term": "Summer 2020",
+    "topic": "Geometric deep learning and few-shot learning",
+    "current": false,
+    "year": 2020
+  },
+  {
+    "name": "H. Azimi",
+    "institution": "University of Ottawa",
+    "level": "PhD candidate",
+    "term": "Summer 2020",
+    "topic": "Deep object detection and few-shot learning",
+    "current": false,
+    "year": 2020
+  },
+  {
+    "name": "W. Zhang",
+    "institution": "McGill University",
+    "level": "Graduate",
+    "term": "Winter 2020",
+    "topic": "Deep learning for data analytics",
+    "current": false,
+    "year": 2020
+  },
+  {
+    "name": "G. Rouhafzay",
+    "institution": "University of Ottawa",
+    "level": "PhD candidate",
+    "term": "Summer and Fall 2019",
+    "topic": "Deep learning for medical data",
+    "current": false,
+    "year": 2019
+  },
+  {
+    "name": "A. Kerkmann",
+    "institution": "University of Ottawa",
+    "level": "Undergraduate",
+    "term": "Winter 2019",
+    "topic": "Deep learning for visual understanding",
+    "current": false,
+    "year": 2019
+  },
+  {
+    "name": "D. Salem",
+    "institution": "University of Ottawa",
+    "level": "Graduate",
+    "term": "Fall 2018",
+    "topic": "Deep learning for image segmentation",
+    "current": false,
+    "year": 2018
+  },
+  {
+    "name": "M. Kuang",
+    "institution": "Carleton University",
+    "level": "Undergraduate",
+    "term": "Summer 2018",
+    "topic": "Deep learning for image classification",
+    "current": false,
+    "year": 2018
+  },
+  {
+    "name": "W. Xin",
+    "institution": "University of Ottawa",
+    "level": "Undergraduate",
+    "term": "Winter 2018",
+    "topic": "3D data analytics",
+    "current": false,
+    "year": 2018
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "year": 2026,
+    "month": "June",
+    "text": "Presented research on teleoperation signal characterization at IEEE I2MTC and haptic feedback for visuomotor policy learning at ICRA RoboTac.",
+    "url": "research.html#robotics"
+  },
+  {
+    "year": 2025,
+    "month": "October",
+    "text": "SHARE accepted to SIGGRAPH Asia Technical Communications.",
+    "url": "publications.html"
+  },
+  {
+    "year": 2025,
+    "month": "September",
+    "text": "Assistive robot learning papers accepted to CoRL Data Workshop and Humanoids ARC Workshop.",
+    "url": "research.html#robotics"
+  },
+  {
+    "year": 2025,
+    "month": "September",
+    "text": "StableMotion accepted to SIGGRAPH Asia.",
+    "url": "https://yxmu.foo/stablemotion-page/"
+  },
+  {
+    "year": 2025,
+    "month": "July",
+    "text": "Invited to review for the Croatian Science Foundation (HRZZ).",
+    "url": "activities.html"
+  },
+  {
+    "year": 2025,
+    "month": "April",
+    "text": "Coughprint accepted to IEEE Transactions on Instrumentation and Measurement.",
+    "url": "https://doi.org/10.1109/TIM.2025.3568985"
+  },
+  {
+    "year": 2025,
+    "month": "January",
+    "text": "Started research on generative motion models.",
+    "url": "research.html#motion"
+  },
+  {
+    "year": 2024,
+    "month": "December",
+    "text": "NRC featured work on AI-powered nutrition for healthy aging.",
+    "url": ""
+  },
+  {
+    "year": 2024,
+    "month": "November",
+    "text": "Invited to assess NSERC Discovery Grant applications.",
+    "url": ""
+  },
+  {
+    "year": 2024,
+    "month": "October",
+    "text": "Invited research presentation at Tokyo University of Science.",
+    "url": ""
+  },
+  {
+    "year": 2024,
+    "month": "Fall",
+    "text": "Taught CSI 4133, Computer Methods in Picture Processing and Analysis, University of Ottawa.",
+    "url": "activities.html"
+  },
+  {
+    "year": 2024,
+    "month": "",
+    "text": "Joined PLOS Digital Health as Academic Editor.",
+    "url": "activities.html"
+  },
+  {
+    "year": 2024,
+    "month": "",
+    "text": "University of Waterloo highlighted co-op student research collaborations.",
+    "url": ""
+  },
+  {
+    "year": 2024,
+    "month": "",
+    "text": "Co-organized the MetaFood workshop at CVPR.",
+    "url": ""
+  },
+  {
+    "year": 2024,
+    "month": "",
+    "text": "Food portion estimation research featured in New Scientist and The Wall Street Journal.",
+    "url": ""
+  },
+  {
+    "year": 2024,
+    "month": "May",
+    "text": "Zara Cook received Best Undergraduate Student Paper recognition at IEEE I2MTC.",
+    "url": ""
+  },
+  {
+    "year": 2024,
+    "month": "May",
+    "text": "NRC highlighted medical AI research.",
+    "url": ""
+  },
+  {
+    "year": 2024,
+    "month": "March",
+    "text": "Invited lecture on human-centric AI for digital health at Florida Institute of Technology.",
+    "url": ""
+  },
+  {
+    "year": 2024,
+    "month": "January",
+    "text": "University of Waterloo and CityNews featured the TRUDLMIA medical AI framework.",
+    "url": ""
+  },
+  {
+    "year": 2023,
+    "month": "December",
+    "text": "Invited to review NSERC Discovery Grant applications.",
+    "url": ""
+  },
+  {
+    "year": 2023,
+    "month": "October",
+    "text": "Invited lecture on human-centric sensing and AI at Lakehead University.",
+    "url": ""
+  },
+  {
+    "year": 2023,
+    "month": "July",
+    "text": "Invited to chair the New Beginning Initiative committee for computer science and electrical and computer engineering.",
+    "url": ""
+  },
+  {
+    "year": 2023,
+    "month": "June",
+    "text": "Paper accepted to CVPR.",
+    "url": ""
+  },
+  {
+    "year": 2023,
+    "month": "May",
+    "text": "Invited to join GenAI4Good open-source initiative.",
+    "url": ""
+  },
+  {
+    "year": 2022,
+    "month": "December",
+    "text": "Invited to review NSERC Alliance grants.",
+    "url": ""
+  },
+  {
+    "year": 2022,
+    "month": "December",
+    "text": "Paper accepted to IEEE Journal of Biomedical and Health Informatics.",
+    "url": ""
+  },
+  {
+    "year": 2022,
+    "month": "November",
+    "text": "Invited to serve as Associate Editor for IEEE Canadian Journal of Electrical and Computer Engineering.",
+    "url": "activities.html"
+  },
+  {
+    "year": 2022,
+    "month": "September",
+    "text": "Guest editorial work for Journal of Sensors.",
+    "url": ""
+  },
+  {
+    "year": 2022,
+    "month": "January",
+    "text": "Recognized as an outstanding reviewer by the IEEE Instrumentation and Measurement Society.",
+    "url": ""
+  },
+  {
+    "year": 2021,
+    "month": "",
+    "text": "Research presented at conferences and workshops including CVIS, MICCAI, CVPR, MeMeA and ICLR.",
+    "url": ""
+  },
+  {
+    "year": 2021,
+    "month": "",
+    "text": "Participated in reviewing for NSERC, the Canadian Space Agency and Creative Destruction Lab.",
+    "url": ""
+  },
+  {
+    "year": 2020,
+    "month": "December",
+    "text": "Received NRC Digital Technologies Value for Canada Award.",
+    "url": ""
+  },
+  {
+    "year": 2020,
+    "month": "November",
+    "text": "Promoted to Senior Research Officer at NRC.",
+    "url": ""
+  },
+  {
+    "year": 2020,
+    "month": "October",
+    "text": "Appointed adjunct assistant professor at the University of Waterloo.",
+    "url": ""
+  },
+  {
+    "year": 2020,
+    "month": "May",
+    "text": "Began collaboration on COVID-Net with the University of Waterloo.",
+    "url": ""
+  },
+  {
+    "year": 2019,
+    "month": "October",
+    "text": "Invited talk on small-data medical analysis at NCHC, Taiwan.",
+    "url": ""
+  },
+  {
+    "year": 2019,
+    "month": "April",
+    "text": "Invited talk on multimodal deep learning at Université du Québec en Outaouais.",
+    "url": ""
+  },
+  {
+    "year": 2018,
+    "month": "October",
+    "text": "Invited talk on transfer learning at the Ottawa AI Workshop.",
+    "url": ""
+  }
+]
